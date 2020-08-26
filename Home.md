@@ -5,6 +5,8 @@ Arduino Micro
 MFRC522(RFID Reaser)
 RFID Cards
 
+Connect the circuit using SPI interface.Please modify the code accordingly if you plan to use i2c or serial communication.
+
 
 
 
